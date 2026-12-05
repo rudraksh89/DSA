@@ -625,4 +625,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/rudraksh89/DSA/tree/master/0287-find-the-duplicate-number) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/rudraksh89/DSA/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
