@@ -638,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0178-rank-scores](https://github.com/rudraksh89/DSA/tree/master/0178-rank-scores) |
 | [0183-customers-who-never-order](https://github.com/rudraksh89/DSA/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/rudraksh89/DSA/tree/master/0184-department-highest-salary) |
+| [0511-game-play-analysis-i](https://github.com/rudraksh89/DSA/tree/master/0511-game-play-analysis-i) |
 | [0595-big-countries](https://github.com/rudraksh89/DSA/tree/master/0595-big-countries) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/rudraksh89/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/rudraksh89/DSA/tree/master/1757-recyclable-and-low-fat-products) |
